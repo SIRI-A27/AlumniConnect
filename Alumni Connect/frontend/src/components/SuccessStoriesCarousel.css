@@ -1,0 +1,55 @@
+.success-carousel-card {
+  background: linear-gradient(155deg, rgba(56, 189, 248, 0.1), transparent 40%), var(--surface-soft);
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  border: 1px solid var(--border);
+  padding: 32px 24px 24px 24px;
+  max-width: 620px;
+  margin: 0 auto 32px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 320px;
+}
+.carousel-logo-wrap {
+  background: #fff;
+  border-radius: 50%;
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+.carousel-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+.carousel-content {
+  text-align: center;
+}
+.carousel-quote {
+  font-style: italic;
+  color: var(--accent);
+  margin: 0 0 8px 0;
+}
+.carousel-dots {
+  margin-top: 18px;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+.carousel-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--muted);
+  display: inline-block;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.carousel-dot.active {
+  background: var(--accent);
+}
